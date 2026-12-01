@@ -1,0 +1,21 @@
+{
+  "name": "meeting-connect-desktop",
+  "version": "1.0.0",
+  "description": "MeetingConnect Desktop Application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.poonam.meetingconnect",
+    "productName": "MeetingConnect",
+    "win": {
+      "target": "nsis"
+    }
+  }
+}

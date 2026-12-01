@@ -1,0 +1,39 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+meeting-connect-backend/target/
+meeting-connect-backend/.mvn/wrapper/maven-wrapper.jar
+
+# Spring configuration containing credentials
+meeting-connect-backend/src/main/resources/application.yaml
+meeting-connect-backend/src/main/resources/application.yml
+meeting-connect-backend/src/main/resources/application.properties
+
+# React / Node
+meeting-connect-frontend/node_modules/
+meeting-connect-frontend/dist/
+meeting-connect-frontend/.env
+meeting-connect-frontend/.env.*
+
+# Electron / Node
+meeting-connect-desktop/node_modules/
+meeting-connect-desktop/dist/
+meeting-connect-desktop/.env
+meeting-connect-desktop/.env.*
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
